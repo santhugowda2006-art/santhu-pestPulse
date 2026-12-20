@@ -1,0 +1,58 @@
+{
+  "test_accuracy": 0.8526148969889065,
+  "macro_f1": 0.8465859077211856,
+  "macro_precision": 0.8580322214715279,
+  "macro_recall": 0.849545271387914,
+  "classification_report": {
+    "Tomato___Bacterial_spot": {
+      "precision": 0.9653179190751445,
+      "recall": 0.784037558685446,
+      "f1-score": 0.8652849740932642,
+      "support": 213.0
+    },
+    "Tomato___Early_blight": {
+      "precision": 0.8809523809523809,
+      "recall": 0.74,
+      "f1-score": 0.8043478260869565,
+      "support": 100.0
+    },
+    "Tomato___Septoria_leaf_spot": {
+      "precision": 0.8131313131313131,
+      "recall": 0.9096045197740112,
+      "f1-score": 0.8586666666666667,
+      "support": 177.0
+    },
+    "Tomato___Target_Spot": {
+      "precision": 0.7727272727272727,
+      "recall": 0.9645390070921985,
+      "f1-score": 0.8580441640378549,
+      "support": 141.0
+    },
+    "accuracy": 0.8526148969889065,
+    "macro avg": {
+      "precision": 0.8580322214715279,
+      "recall": 0.849545271387914,
+      "f1-score": 0.8465859077211856,
+      "support": 631.0
+    },
+    "weighted avg": {
+      "precision": 0.8662230471268332,
+      "recall": 0.8526148969889065,
+      "f1-score": 0.852153263422977,
+      "support": 631.0
+    }
+  },
+  "num_test_images": 631,
+  "class_names": [
+    "Tomato___Bacterial_spot",
+    "Tomato___Early_blight",
+    "Tomato___Septoria_leaf_spot",
+    "Tomato___Target_Spot"
+  ],
+  "model_version": "v1.0.0",
+  "dataset_name": "PlantVillage",
+  "crop_scope": "Tomato",
+  "split_note": "Held-out test split from the documented dataset; not Maharashtra field validation.",
+  "review_below_confidence": 0.8,
+  "unknown_below_confidence": 0.55
+}
